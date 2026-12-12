@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit the prior contributions in ATTRIBUTION.md."
+type: software
+title: "Fourth and eighth powers of power sums"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/power-sums-lean"
+abstract: "Lean proofs excluding fourth and eighth powers from the equation in MathOverflow 144208 and giving explicit finite bounds for every fixed positive outer exponent divisible by four. Developed with OpenAI Codex."
+license: Apache-2.0
